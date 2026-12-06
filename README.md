@@ -13,7 +13,12 @@ I enjoy creating interactive user interfaces, developing backend services, and t
 A web application for creating personalized developer portfolios based on GitHub data.
 **Technologies:** Vue.js, Node.js, Express, PostgreSQL, Three.js
 [Web-site](https://devfolio2-production-f7d63b9b.up.railway.app/)
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4eeb1b88-4989-4201-8fea-6414f393ea1f" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/a01c9038-3f6b-46d7-8784-d68a50d9500d" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/4812f8a6-bd70-4b35-a59c-79dbe925589f" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/787aeb71-dcbd-44ac-98ff-9d7d3ebc001d" />
+
+
+
 
 
 ### [Garage Business](https://github.com/zahar141106/cargame)
