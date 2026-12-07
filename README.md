@@ -3,7 +3,7 @@
 ### Full-Stack Developer
 Vue.js, Node.js, Python
 
-I create web applications and digital products — from idea to deployment
+I create web applications and digital products - from idea to deployment
 I enjoy creating interactive user interfaces, developing backend services, and turning ideas into functional products
 
 ---
