@@ -86,4 +86,5 @@ An authentication system with user registration, email verification, and JWT aut
 ## Contacts
 
 GitHub: [@zahar141106](https://github.com/zahar141106)
-https://t.me/ryzhikov_zakhar
+
+Telegram: https://t.me/ryzhikov_zakhar
