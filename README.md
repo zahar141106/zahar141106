@@ -41,7 +41,8 @@ A Telegram bot that finds potential business clients in the city selected by the
 ### [RegLog](https://github.com/zahar141106/reglog)
 An authentication system with user registration, email verification, and JWT authentication. 
 **Technologies:** Node.js, Prisma, PostgreSQL
-<img width="479" height="897" alt="image" src="https://github.com/user-attachments/assets/8319b90d-eb8a-49ab-8b71-9de0250d78c8" />
+<img width="479" height="897" alt="image" src="https://github.com/user-attachments/assets/70a1ed10-7c7f-49b6-b803-8ec08830eca5" />
+
 
 
 
