@@ -25,6 +25,14 @@ A web application for creating personalized developer portfolios based on GitHub
 A browser-based 3D car business simulator with interactive vehicles and garage management.
 **Technologies:** JavaScript, Three.js, HTML5, CSS3
 [Demo version](https://zahar141106.github.io/cargame/)
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/9f5ff0e4-7bc2-447d-a246-0b45f84525a1" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/eaf56f0a-7bbe-478c-b5e1-f32e0c0475f1" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/c44fb13c-a894-4191-8646-4d9bbdf8f75f" />
+
+
+
+
+
 
 ### [LeadHunter](https://github.com/zahar141106/LeadHunter)
 A Telegram bot that finds potential business clients in the city selected by the user and in the category selected by the user from the options provided (cafes, restaurants, coffee shops, dentists, car services, beauty salons, barbershops, flower shops), by analyzing data from Yandex Maps.
