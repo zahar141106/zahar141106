@@ -21,7 +21,7 @@ A web application for creating personalized developer portfolios based on GitHub
 
 
 
-### [Garage Business](https://github.com/zahar141106/cargame)
+### [CAR TRADER](https://github.com/zahar141106/cargame)
 A browser-based 3D car business simulator with interactive vehicles and garage management.
 **Technologies:** JavaScript, Three.js, HTML5, CSS3
 [Demo version](https://zahar141106.github.io/cargame/)
